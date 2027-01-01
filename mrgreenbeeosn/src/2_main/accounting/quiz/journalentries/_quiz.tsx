@@ -26,7 +26,6 @@ export default function (): React.JSX.Element {
 			options: [
 				"",
 				"",
-				"",
 				""
 			],
 			correctAnswer: 0,
@@ -36,7 +35,6 @@ export default function (): React.JSX.Element {
 			id: 2,
 			question: "",
 			options: [
-				"",
 				"",
 				"",
 				""
@@ -50,7 +48,6 @@ export default function (): React.JSX.Element {
 			options: [
 				"",
 				"",
-				"",
 				""
 			],
 			correctAnswer: 0,
@@ -60,7 +57,6 @@ export default function (): React.JSX.Element {
 			id: 4,
 			question: "",
 			options: [
-				"",
 				"",
 				"",
 				""
@@ -74,7 +70,6 @@ export default function (): React.JSX.Element {
 			options: [
 				"",
 				"",
-				"",
 				""
 			],
 			correctAnswer: 0,
@@ -84,7 +79,6 @@ export default function (): React.JSX.Element {
 			id: 6,
 			question: "",
 			options: [
-				"",
 				"",
 				"",
 				""
@@ -98,7 +92,6 @@ export default function (): React.JSX.Element {
 			options: [
 				"",
 				"",
-				"",
 				""
 			],
 			correctAnswer: 0,
@@ -108,7 +101,6 @@ export default function (): React.JSX.Element {
 			id: 8,
 			question: "",
 			options: [
-				"",
 				"",
 				"",
 				""
@@ -122,7 +114,6 @@ export default function (): React.JSX.Element {
 			options: [
 				"",
 				"",
-				"",
 				""
 			],
 			correctAnswer: 0,
@@ -132,7 +123,6 @@ export default function (): React.JSX.Element {
 			id: 10,
 			question: "",
 			options: [
-				"",
 				"",
 				"",
 				""

@@ -11,3 +11,7 @@ URL: https://drive.google.com/drive/folders/1q092NaFfZPBOHK0jog4viyRCzDDTgbZC
 # Vietnamwork
 
 URL: https://www.vietnamworks.com/ho-so?tab=attached-cv
+
+# WhatsApp
+
+URL: https://web.whatsapp.com/
