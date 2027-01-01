@@ -1,6 +1,6 @@
 # HIEU KHAU
 
-**Corporate Accountant | Audit | Front-End Developer** | Ho Chi Minh City, Vietnam
+**Corporate Accountant | Audit | Front-End Web Projects** | Ho Chi Minh City, Vietnam
 
 - **Gmail / Chat / Meet:** khauhieu@gmail.com
 - **Instagram:** instagram.com/mr.greenbee.ongsiengnang

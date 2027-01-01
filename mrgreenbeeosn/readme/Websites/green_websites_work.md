@@ -12,6 +12,12 @@ URL: https://drive.google.com/drive/folders/1q092NaFfZPBOHK0jog4viyRCzDDTgbZC
 
 URL: https://www.vietnamworks.com/ho-so?tab=attached-cv
 
+
+# TOP CV
+
+URL: https://www.topcv.vn/quan-ly-cv
+
+
 # WhatsApp
 
 URL: https://web.whatsapp.com/
