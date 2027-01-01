@@ -8,14 +8,15 @@
 - **GitHub:**
   - github.com/MrGreenBeeOsn
   - github.com/MrBlueBeeOsn
+  - github.com/MrPlumBeeOsn
 
 ---
 
 ## PROJECTS & FRONT-END EXPERIENCE
 
 ### Front-End Developer – Self-employed | May 2022 – Present
-- Built and maintained two educational web applications for accounting and English learning using React, TypeScript, Vite, CSS, and GitHub Pages.
-- Created structured content and interactive learning resources covering corporate accounting and English knowledge.
+- Built and maintained three educational web applications for accounting, English learning, and spreadsheet/programming notes using React, TypeScript, Vite, CSS, and GitHub Pages.
+- Created structured content and interactive learning resources covering corporate accounting, English, spreadsheets, and programming shortcuts.
 - **MrGreenBeeOsn (Accounting):**
   - Live: mrgreenbeeosn.github.io
   - Source: github.com/MrGreenBeeOsn/MrGreenBeeOsn.github.io
@@ -23,6 +24,10 @@
   - Live: mrbluebeeosn.github.io
   - Source: github.com/MrBlueBeeOsn/MrBlueBeeOsn.github.io
   - Instagram: instagram.com/mr.bluebee.ongsiengnang
+- **MrPlumBeeOsn (Spreadsheets & Programming Notes):**
+  - Live: mrplumbeeosn.github.io
+  - Source: github.com/MrPlumBeeOsn/MrPlumBeeOsn.github.io
+  - Instagram: instagram.com/mr.plumbee.ongsiengnang
 
 ---
 
